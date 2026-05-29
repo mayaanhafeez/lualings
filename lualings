@@ -1,0 +1,2 @@
+#!/usr/bin/env bash
+exec lua "$(dirname "$0")/lualings.lua" "$@"
